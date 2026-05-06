@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ML model artifacts
+data/model.joblib
+data/scaler.joblib
+data/
+
+# Frontend
+node_modules/
+dist/
+.vite/
